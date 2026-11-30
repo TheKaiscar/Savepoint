@@ -1,0 +1,110 @@
+[
+  {
+    "file": "hollow-knight-silksong-review.md",
+    "slug": "hollow-knight-silksong-review",
+    "title": "Hollow Knight: Silksong \u2014 The Architecture of Precision",
+    "date": "2026-11-26",
+    "category": "Reviews",
+    "author": "Thanh Nguyen",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg",
+    "summary": "Seven years of meticulous craft culminate in a soaring action-platformer whose acrobatic combat, vertical world design, and aching atmosphere set a new high-water mark for the genre.",
+    "featured": true,
+    "tags": [
+      "metroidvania",
+      "indie",
+      "pc",
+      "action-platformer"
+    ],
+    "score": 9.5
+  },
+  {
+    "file": "cozy-games-after-ranked-queue.md",
+    "slug": "cozy-games-after-ranked-queue",
+    "title": "Why Cozy Games Became Our Favorite Refuge After Ranked Queue",
+    "date": "2026-11-22",
+    "category": "Essays",
+    "author": "Maya Lin",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg",
+    "summary": "From lakeside herb gardens to low-stakes fishing piers, slow-paced games are no longer a niche detour \u2014 they are an essential emotional counterweight to hyper-competitive play.",
+    "featured": false,
+    "tags": [
+      "cozy-games",
+      "game-design",
+      "culture",
+      "indie"
+    ],
+    "score": null
+  },
+  {
+    "file": "neon-drift-protocol-indie-pick.md",
+    "slug": "neon-drift-protocol-indie-pick",
+    "title": "Inertial Drift: A 90-Minute Masterclass in Arcade Risk-Reward",
+    "date": "2026-11-18",
+    "category": "Indie Picks",
+    "author": "Devon Park",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184480/ss_e0154ed695820352b129e1a3bd12e73e5bdd9340.1920x1080.jpg",
+    "summary": "This razor-focused twin-stick arcade racer strips away open-world bloat to deliver pure midnight highway flow, electric synth percussion, and unforgettable split-second corners.",
+    "featured": false,
+    "tags": [
+      "racing",
+      "roguelite",
+      "indie",
+      "arcade"
+    ],
+    "score": 9.0
+  },
+  {
+    "file": "oled-handhelds-2026-guide.md",
+    "slug": "oled-handhelds-2026-guide",
+    "title": "OLED Handhelds in 2026: Are Portable Consoles Finally Winning?",
+    "date": "2026-11-14",
+    "category": "Hardware",
+    "author": "Samira Okafor",
+    "cover": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Comparison_of_Nintendo_Switch%2C_Nintendo_Switch_OLED%2C_and_Steam_Deck.jpg",
+    "summary": "After a year of living primarily on portable OLED gaming hardware, we break down battery life, ergonomics, display clarity, and why couch play is reshaping how we finish our backlogs.",
+    "featured": false,
+    "tags": [
+      "hardware",
+      "handhelds",
+      "oled",
+      "buying-guide"
+    ],
+    "score": null
+  },
+  {
+    "file": "lost-art-of-the-game-manual.md",
+    "slug": "lost-art-of-the-game-manual",
+    "title": "The Lost Art of the Game Manual: What We Left Behind in the Box",
+    "date": "2026-11-09",
+    "category": "Essays",
+    "author": "Thanh Nguyen",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.1920x1080.jpg",
+    "summary": "Before ten-minute unskippable tutorial pop-ups, a thirty-page staple-bound booklet on the car ride home taught us the lore, the controls, and the magic of a new world.",
+    "featured": false,
+    "tags": [
+      "retro",
+      "print-design",
+      "preservation",
+      "essays"
+    ],
+    "score": null
+  },
+  {
+    "file": "chrono-forge-tactics-review.md",
+    "slug": "chrono-forge-tactics-review",
+    "title": "Into the Breach: Mastering Turn-Order Manipulation on Hard Mode",
+    "date": "2026-11-04",
+    "category": "Reviews",
+    "author": "Maya Lin",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg",
+    "summary": "With miniature diorama battlefields and an ingenious telegraph-and-displacement combat system, Into the Breach makes every single grid square feel like a chessmaster's gambit.",
+    "featured": false,
+    "tags": [
+      "tactics",
+      "rpg",
+      "strategy",
+      "review"
+    ],
+    "score": 8.8
+  }
+]
