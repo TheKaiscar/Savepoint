@@ -1,3 +1,0 @@
-0000000000000000000000000000000000000000 74931ad35febc15adfebd72d22e3e5946661ec57 LawsonLay <16518194+Sounides@users.noreply.github.com> 1795995727 -0600	commit (initial): Initial commit: Savepoint gaming blog, Write Studio, Site Design Background slide, and README
-74931ad35febc15adfebd72d22e3e5946661ec57 97ac9089d77c3f2a253d57060803aac36912ed88 LawsonLay <16518194+Sounides@users.noreply.github.com> 1795996271 -0600	commit: Remove public Write buttons; restrict Write Studio access to URL only
-97ac9089d77c3f2a253d57060803aac36912ed88 9af94af55c6092b31907d3afd5aa2f25cf61d16e LawsonLay <16518194+Sounides@users.noreply.github.com> 1795996384 -0600	commit: Add .nojekyll for clean static GitHub Pages serving
